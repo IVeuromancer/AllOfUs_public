@@ -1,0 +1,4 @@
+# # Jupyter notebooks
+# *.ipynb
+.ipynb_checkpoints/
+clustercorrelateconquer/transformer.ipynb
